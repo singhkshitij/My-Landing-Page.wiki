@@ -11,7 +11,7 @@
     It will launch the application in your default browser at url : **http://localhost:3000**
 
 4. Open the **configuration.json** file and edit the keys based on the instructions provided in the manual.<br/>
-   Setup Manual :
+   Setup Manual : [https://github.com/singhkshitij/My-Landing-Page/wiki/Configurations](https://github.com/singhkshitij/My-Landing-Page/wiki/Configurations)
 
 5. Once done with your changes, verify everything in your local browser. 
 
