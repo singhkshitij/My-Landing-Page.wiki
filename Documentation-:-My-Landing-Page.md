@@ -1,5 +1,3 @@
-## Welcome to My Landing Page Documentation !
-
 1. To Get Started, Fork the repository to your github account: 
  
 2. Clone the forked repo from your account using : <br/>
