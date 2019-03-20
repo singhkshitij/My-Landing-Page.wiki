@@ -10,7 +10,7 @@
    `npm start` <br/>
     It will launch the application in your default browser at url : **http://localhost:3000**
 
-4. Open the **configuration.json** file and edit the keys based on the instructions provided in the manual.<br/>
+4. Open the **configuration.json** file and edit the keys based on the instructions provided in the table below.<br/>
    
 ## Configurations : 
 
