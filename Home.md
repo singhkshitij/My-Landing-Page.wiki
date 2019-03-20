@@ -19,4 +19,7 @@
 
 6. Now open **package.json** file and change the `homepage` key with your own username. Ex : <br/>
 
-Change `"homepage": "https://singhkshitij.github.io/My-Landing-Page"` To `"homepage": "https://<your_username>.github.io/My-Landing-Page",`
+>    Change `"homepage": "https://singhkshitij.github.io/My-Landing-Page"` To `"homepage": "https://<your_username>.github.io/My-Landing-Page",`
+
+7. Run `npm run deploy` and congrats your landing page is up and running. <br/>
+   To see it live , visit :  https://<your_username>.github.io/My-Landing-Page
